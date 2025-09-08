@@ -1,0 +1,10 @@
+# .gitignore file
+
+# Python virtual environment
+venv/
+
+# Local ChromaDB database
+db/
+
+# Environment variables
+.env
