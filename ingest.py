@@ -2,7 +2,6 @@ import pandas as pd
 import chromadb
 # Import the class directly
 from chromadb.utils.embedding_functions import SentenceTransformerEmbeddingFunction
-import os
 from dotenv import load_dotenv
 
 load_dotenv()
